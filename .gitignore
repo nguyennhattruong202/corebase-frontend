@@ -7,18 +7,60 @@ yarn-error.log*
 pnpm-debug.log*
 lerna-debug.log*
 
-node_modules
+# Runtime data
+pids
+*.pid
+*.seed
+*.pid.lock
+
+# Diagnostic reports
+report.*.json
+
+# Coverage
+coverage
+*.lcov
+.nyc_output
+
+# Dependency directories
+node_modules/
+jspm_packages/
+
+# Build outputs
 dist
 dist-ssr
-*.local
+build
+.output
 
-# Editor directories and files
+# Env files
+.env
+.env.*
+!.env.example
+
+# Cache
+.cache
+.parcel-cache
+.vite/
+*.tsbuildinfo
+
+# Editor
 .vscode/*
 !.vscode/extensions.json
 .idea
 .DS_Store
+
+# OS / misc
 *.suo
 *.ntvs*
 *.njsproj
 *.sln
 *.sw?
+
+# Yarn / pnpm
+.pnpm-store
+.pnp.*
+.yarn/*
+!.yarn/patches
+!.yarn/plugins
+!.yarn/releases
+!.yarn/sdks
+!.yarn/versions
