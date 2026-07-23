@@ -7,11 +7,9 @@ const MainLayout = () => {
   return (
     <Box sx={{ minHeight: "100vh", display: "flex", flexDirection: "column" }}>
       <Header />
-
       <Box component="main" sx={{ flex: 1, px: 4, py: 4 }}>
         <Outlet />
       </Box>
-
       <Footer />
     </Box>
   );

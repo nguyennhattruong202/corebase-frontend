@@ -1,15 +1,20 @@
-import { Box, Typography } from "@mui/material";
+// src/pages/application-hub/ApplicationHub.jsx
+import { Box, Typography } from '@mui/material';
+import AppGrid from '../../components/application/AppGrid';
 
 const ApplicationHub = () => {
   return (
     <Box>
-      <Typography variant="h4" fontWeight={700}>
-        Application Hub
-      </Typography>
+      <Box mb={4}>
+        <Typography variant="h5" fontWeight={500} gutterBottom>
+          Application hub
+        </Typography>
+        <Typography variant="body1" color="text.secondary">
+          Chọn module bạn muốn sử dụng
+        </Typography>
+      </Box>
 
-      <Typography color="text.secondary" sx={{ mt: 1 }}>
-        Chào mừng bạn đến với Corebase.
-      </Typography>
+      <AppGrid />
     </Box>
   );
 };
