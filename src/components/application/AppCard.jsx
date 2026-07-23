@@ -2,7 +2,7 @@ import { Box, Card, CardContent, Chip, Typography } from "@mui/material";
 import { useNavigate } from "react-router-dom";
 import { APP_STATUS } from "../../constants/apps";
 
-const AppCard = ({ app }) => {
+const AppCard = ({ app, icon: Icon }) => {
   const navigate = useNavigate();
   const isComingSoon = app.status === APP_STATUS.COMING_SOON;
 
@@ -21,9 +21,9 @@ const AppCard = ({ app }) => {
         "&:hover": isComingSoon
           ? {}
           : {
-              transform: "translateY(-2px)",
-              boxShadow: 3,
-            },
+            transform: "translateY(-2px)",
+            boxShadow: 3,
+          },
       }}
     >
       <CardContent sx={{ display: "flex", flexDirection: "column", gap: 1.5 }}>
@@ -39,7 +39,14 @@ const AppCard = ({ app }) => {
             fontSize: "24px",
           }}
         >
-          {app.icon}
+          {Icon && (
+            <Icon
+              sx={{
+                fontSize: 28,
+                color: "primary.main",
+              }}
+            />
+          )}
         </Box>
 
         <Box>
